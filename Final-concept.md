@@ -11,9 +11,12 @@ Mensen met een beperking willen er heel graag bij horen en willen heel graag hel
   * Het liefst wel gewoon gratis houden en uit liefdadigheid doen om het web meer toegankelijk te maken.
 
 **Notes:**
-Toegankelijktijd - Het is tijd voor toegankelijkheid
-Toegankeongelijkheid
-Toegankelijkheidtijd
+* Toegankelijktijd - Het is tijd voor toegankelijkheid
+* Toegankeongelijkheid
+* Toegankelijkheidtijd
+* DigitaalToegankelijk
+* SamenToegankelijk
+* Het Toegankelijke Web
 
 Een sociaal medium voor beperkte mensen is ook weer zo raar en dat willen zij ook helemaal niet. Het moet ook te gebruiken zijn voor niet beperkte mensen. Het moeten gewoon discussies zijn (die dus wel toegankelijk zijn). Wellicht inclusief meetups etc.
 
@@ -27,4 +30,13 @@ Je wilt eigenlijk dat mensen bij het openen van de website al hun voorkeur geven
 
 In de praktijk maken deze subdomeinen allemaal gebruik van dezelfde API/database, maar het visuele gedeelte verschilt per geval. Voor Roger zou je dan: geluid.example.com kunnen doen.
 
-Wordt vervolgd
+Een platform omtrent toegankelijkheid door, voor en met 'ontoegankelijken':
+* Artikelen
+* Meetups
+* Profielen
+* Tools
+* In contact komen met elkaar (ook voor bedrijven)
+
+Ik wil mij met name focussen op Roger (slechtziende) en de website/het platform wordt gevuld met statische data.
+
+Wordt vervolgd..
