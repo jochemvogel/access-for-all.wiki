@@ -12,6 +12,8 @@ Uit de testen van vorige week bleek dat Roger wel iets kon zien. Ik vroeg mij da
  
 Daarnaast testte ik het spreken. Dit werkte soms wel en soms niet. Hoe dit nou precies werkt (in combinatie met het niet goed werken van de tab toets), weet ik nog niet. Het lijkt een ‘probleem’ te zijn met Supernova. Het lijkt alsof deze alles overruled. Hier moet ik dus een oplossing voor vinden. Wat wel bleek, was dat de tekst heel langzaam werd voorgelezen. Ik had de snelheid op 0.1 gezet, maar ik merkte zelf niet zo veel verschil. Schijnbaar was dit bij Roger wel het geval. Dit moet dus weer op de normale snelheid gaan.
 
+Het menu had ik overigens links gezet, aangezien hij links nog het meeste ziet.
+
 ![Screenshot test week 2](https://i.ibb.co/j3fqfWy/Screenshot-2021-04-16-at-11-11-28.png)
  
 # Wat heb ik geleerd?
