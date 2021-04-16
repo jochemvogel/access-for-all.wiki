@@ -2,7 +2,7 @@
 
 Mensen met een beperking willen er heel graag bij horen en willen heel graag helpen. Zo helpt Roger bijvoorbeeld een stichting met het meer toegankelijk maken van de website. Hij is bezig met WCAG en hij wilde graag meer weten van contrast. Ook wilde hij graag in gesprek gaan met … om te kijken hoe zij dat allemaal ervaart. Hieruit kon ik halen dat Roger, net als ieder ander mens, graag nuttig wilt zijn. Hij wilt graag zijn steentje bijdragen aan het meer toegankelijk maken van het web.
 
-**Ideeen:**:
+**Ideeen:**
 
 * Platform waar 'beperkte' mensen met elkaar in contact kunnen komen
   * Zij kunnen praten over hoe zij alles ervaren. Zij kunnen meetings organiseren om te discussiëren over hoe zij het web toegankelijker kunnen maken.
