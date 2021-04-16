@@ -1,0 +1,1 @@
+_Minor Web - Human Centered Design_ | **[Jochem Vogel](https://github.com/jochemvogel)**
