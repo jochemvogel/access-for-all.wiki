@@ -31,7 +31,7 @@ Je wilt eigenlijk dat mensen bij het openen van de website al hun voorkeur geven
 In de praktijk maken deze subdomeinen allemaal gebruik van dezelfde API/database, maar het visuele gedeelte verschilt per geval. Voor Roger zou je dan: geluid.example.com kunnen doen.
 
 Een platform omtrent toegankelijkheid door, voor en met 'ontoegankelijken':
-* Artikelen
+* (Toegankelijke !) Artikelen (Dus ook video's, audio etc.)
 * Meetups
 * Profielen
 * Tools
