@@ -26,7 +26,9 @@ Ik had een menu gemaakt dat uitklapbaar was door middel van de enter toets. Ik k
 Door Supernova werkte dit niet zo lekker. Het hele tabben werkt niet goed en daarom was de uitkomst van de test anders dan dat ik verwacht had. Uiteindelijk maakte ik ook een fout bij het testen. Ik zei: klik op spatie om het open te klappen. Dit gaat natuurlijk niemand doen als hij op een andere website komt. Het moet natuurlijk aanvoelen. Nu zei ik het eigenlijk al voor. 
  
 Hij is nu genoodzaakt om de muis te gebruiken, maar dit doet hij liever niet. Probeer het dus toegankelijk te maken voor zijn screenreader (Supernova). Het enige probleem is alleen nog dat deze niet zo lekker werkt en zijn eigen zin doet.
- 
+
+![Screenshot test week 1](https://i.ibb.co/kJSZgXf/Screenshot-2021-04-16-at-11-11-02.png)
+
 # Wat heb ik geleerd?
 Een van de dingen die ik geleerd heb, is het testen van jouw aannames. Het is een inkoppertje, maar je leert er toch altijd weer van als je gaat testen. Ik heb een heel menu in elkaar gezet, maar uiteindelijk werkte het niet goed. Kun je beter een aantal kleine dingen doen. Als er dan iets ‘werkt’, kun je het verder uitbreiden en testen.
  
