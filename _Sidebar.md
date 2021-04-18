@@ -12,7 +12,6 @@
 * [User Scenario](https://github.com/jochemvogel/human-centered-design-2021/wiki/User-Scenario)
 
 # 🔍 Review
-* [Rubric](https://github.com/jochemvogel/human-centered-design-2021/wiki)
 * [Conclusion](https://github.com/jochemvogel/human-centered-design-2021/wiki/Conclusion)
 * [Sources](https://github.com/jochemvogel/human-centered-design-2021/wiki/Sources)
 
