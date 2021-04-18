@@ -3,7 +3,7 @@
 # 🧪 Test verslagen
 * [Week 1](https://github.com/jochemvogel/human-centered-design-2021/wiki/Testverslag-week-1)
 * [Week 2](https://github.com/jochemvogel/human-centered-design-2021/wiki/Testverslag-week-2)
-* [Week 3](https://github.com/jochemvogel/human-centered-design-2021/wiki)
+* [Week 3](https://github.com/jochemvogel/human-centered-design-2021/wiki/Testverslag-week-3)
 
 # 💫 Others
 * [Final Concept](https://github.com/jochemvogel/human-centered-design-2021/wiki/Final-concept)
