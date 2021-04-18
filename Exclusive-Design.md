@@ -16,13 +16,13 @@ Wat is het en waar komt het vandaan..
 
 ### Toepassing
 
-## 3). Prioritise identity
+## 3). Prioritise Identity
 
 ### Omschrijving
 
 ### Toepassing
 
-## 4). Add nonsense
+## 4). Add Nonsense
 
 ### Omschrijving
 
