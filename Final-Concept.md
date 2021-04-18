@@ -12,7 +12,6 @@ Dit is de chronologische volgorde:
 5. Meetups
 6. Verdere ideeën uitwerken.
 
-
 Je wilt eigenlijk dat mensen bij het openen van de website al hun voorkeur geven over hoe zij de website willen bedienen. Dus normaal, groot, met geluid, met beeld etc. Checkboxes. Deze redirecten dan naar:
 * groot.example.com
 * geluid.example.com
@@ -23,7 +22,4 @@ Je wilt eigenlijk dat mensen bij het openen van de website al hun voorkeur geven
 
 In de praktijk maken deze subdomeinen allemaal gebruik van dezelfde API/database, maar het visuele gedeelte verschilt per geval. Voor Roger zou je dan: geluid.example.com kunnen doen.
 
-EIwil mij met name focussen op Roger (slechtziende) en de website/het platform wordt gevuld met statische data.
-
-
-ffffWordt vervolgd..
+Ik wil mij voor dit vak met name focussen op Roger (slechtziende) en de website/het platform wordt gevuld met statische data.
