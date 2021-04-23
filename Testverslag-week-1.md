@@ -29,7 +29,9 @@ Hij is nu genoodzaakt om de muis te gebruiken, maar dit doet hij liever niet. Pr
 
 ![Screenshot test week 1](https://i.ibb.co/kJSZgXf/Screenshot-2021-04-16-at-11-11-02.png)
 
-# Wat heb ik geleerd?
+# Wat heb ik geleerd en waar heeft het in geresulteerd?
+
+_Toevoegen hoe het testresultaat is toegepast om het ontwerp te verbeteren_
 Een van de dingen die ik geleerd heb, is het testen van jouw aannames. Het is een inkoppertje, maar je leert er toch altijd weer van als je gaat testen. Ik heb een heel menu in elkaar gezet, maar uiteindelijk werkte het niet goed. Kun je beter een aantal kleine dingen doen. Als er dan iets ‘werkt’, kun je het verder uitbreiden en testen.
 
 Daarnaast heb ik over het algemeen al het een en ander over Rogier geleerd. Ik heb gezien dat hij graag wilt leren en wilt blijven doen wat hij altijd al gedaan heeft. Hij is er zich van bewust dat hij bij bepaalde punten tegen dingen aan loopt, maar dit weerhoudt hem er niet van om te kijken hoe hij dingen beter kan maken (voor zichzelf).
