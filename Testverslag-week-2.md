@@ -24,7 +24,10 @@ Het menu had ik overigens links gezet, aangezien hij links nog het meeste ziet.
 
 Ook had ik een artikel aan mijn test toegevoegd om te kijken hoe hij dat zou ervaren. Het werkte goed en hij kon het artikel horen. Het werd voorgelezen door de SpeechSynthesis Web API. Er was een ding wat mij opviel en wat hij terecht aan gaf. Wat hij mist bij artikelen is het overzicht. Hoe lang is het? Wat zijn de subkopjes? Goed punt, want dat is wat 'wij' immers ook doen. Als wij een artikel lezen kijken we even hoe lang het is en scannen we de subkopjes om te kijken of dit wel iets is dat wij interessant vinden. Roger kan dit natuurlijk niet. Daarom is een kleine introductie van het artikel best een goed idee. Waar gaat het over? Wat zijn de subkopjes? Hoe lang duur het? Kon je met een bepaalde toetsencombinatie naar een volgend kopje gaan? Op een bepaalde manier terug naar de inhoud? Leuke dingen om de volgende test mee aan de slag te gaan.
  
-# Wat heb ik geleerd?
+# Wat heb ik geleerd en waar heeft het in geresulteerd?
+
+_Toevoegen hoe het testresultaat is toegepast om het ontwerp te verbeteren_
+
 Het toevoegen van een overzicht aan een artikel was wel iets waar ik nooit eerder aan gedacht had. Het is super logisch, want ik doe het ook altijd. Als je slechtziend/blind ben, kun je dit natuurlijk helemaal niet en gaat die screenreader maar ratelen.
 
 Ook weet ik nu dat ALS ik tekst gebruik dit sans-serif 'moet' zijn. Uit de test bleek dat Roger dit het beste kon lezen. Hoofdletters (uppercase) zorgde er niet voor dat hij het beter kon lezen. Bold wel een beetje, maar niet extreem veel.
