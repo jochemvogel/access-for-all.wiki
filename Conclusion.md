@@ -38,3 +38,27 @@ Eigenlijk is dit niet iets voor tijdens een test, maar meer vooraf. Je kan er zo
 Zorg dat je voor de beoordeling in je Readme (of wiki) een conclusie schrijft waar je in gaat op de leerdoelen en criteria en hoe je dit hebt gehaald. Dit is je bewijsvoering voor het vak.
 
 Schrijf ook op wat je van het vak vond enzo
+
+## Criteria
+### Maak verschillende ontwerpen, versies en varianten van je opdracht. Experimenteer met verschillende vormen van interactie en vormgeving. Wat werkt goed? Wat werkt niet goed?
+
+In de [User Scenario](https://github.com/jochemvogel/access-for-all/wiki/User-Scenario) is wel aardig te vinden wat er goed werkt en wat niet. 
+
+Daarnaast heb ik in test 2 een variant mét en een variant zonder audio gemaakt. Daaruit bleek dat de variant met audio het beste werkt voor Roger en daarom heb ik dit meegenomen in het uiteindelijke ontwerp.
+
+### Beschrijf je test-persoon met een User Scenario.
+Zie [User Scenario](https://github.com/jochemvogel/access-for-all/wiki/User-Scenario).
+
+### Test je ideeen en ontwerp 3 keer met de test-persoon. Verbeter je ontwerp op basis van de feedback die je hebt gekregen uit de tests. Documenteer de testen goed.
+
+Zie testverslagen van [week1](https://github.com/jochemvogel/access-for-all/wiki/Testverslag-week-1), [week 2](https://github.com/jochemvogel/access-for-all/wiki/Testverslag-week-2) en [week 3](https://github.com/jochemvogel/access-for-all/wiki/Testverslag-week-3).
+
+De tests zijn overigens hier te vinden: https://hcd.jchm.dev/tests/
+
+### Leg de exclusive design principles uit en beschrijf hoe je die hebt toegepast.
+Zie [Exclusive Design](https://github.com/jochemvogel/access-for-all/wiki/Exclusive-Design)
+
+###Zorg dat je voor de beoordeling in je Readme (of wiki) een conclusie schrijft waar je in gaat op de leerdoelen en criteria en hoe je dit hebt gehaald. Dit is je bewijsvoering voor het vak.
+Aanschouw
+
+## Overall
