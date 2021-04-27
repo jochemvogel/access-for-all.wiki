@@ -1,6 +1,13 @@
 # Background information
 
-Wat is het en waar komt het vandaan..
+Exclusive Design is een idee van [Vasilis](https://exclusive-design.vasilis.nl/). Deze principes zijn gebaseerd op (en eigenlijk tegenhanger van) de [https://inclusivedesignprinciples.org/nl/](Inclusive Design Principles). Maar om inclusieve websites te kunnen maken, is het nodig om ook te weten te komen wie de exclusieve personen zijn. 
+
+Om te testen of het goede principes zijn, kun je ze het beste omdraaien en te kijken wat er dan gebeurt. Dat heeft Vasilis gedaan. Hij heeft de Inclusive Design Principles omgedraaid en kreeg de volgende vier Exclusive Design Principles:
+
+1. ~~Consider all contexts~~ - Study situation
+2. ~~Be consistent~~ - Ignore conventions
+3. ~~Prioritise content~~ - Prioritise identity
+4. ~~Add value~~ - Add nonsense
 
 # Exclusive Design Principles
 
@@ -22,6 +29,8 @@ Het staat er goed: **_de verwachte manier van handelen_** en **_wat de mensen me
 
 Op het moment dat je gaat ontwerpen voor Roger moet je jouw ontwerp niet baseren op conventies, maar baseren op wat je hebt gezien nadat je getest hebt.
 
+Vaak zijn conventies niet eens zo heel goed. De standaarden zijn vaak zelfs slecht.
+
 ### Toepassing
 Roger ziet met zijn linkeroog nog het beste. Om deze reden heb ik een groot menu aan de linkerkant gemaakt die 25% van het beeld in beslag neemt. Dit is iets dat je normaal gesproken nooit moet doen. Maak een mooi menu dat uitklapt en zet deze bovenin zouden de meeste zeggen. Deze conventies is niet iets dat ik moet meenemen bij het ontwerpen voor Roger. Doordat Roger toch niet veel meer ziet met zijn rechteroog (en dus grotendeels via audio de site tot zich neemt) is het mogelijk om de 'main content' niet zo erg groot te maken.
 
@@ -34,7 +43,7 @@ Alleen op het moment dat je iets ontwerpt voor wat oudere mensen én de website 
 
 Dit komt allemaal weer samen bij het eerste onderdeel: bestudeer de situatie. Wie is de persoon waar jij het voor maakt? Hecht deze waarde aan snelheid of aan humor? Beiden misschien?
 
-Door de identiteit voorop te stellen, kom je ongetwijfeld op inzichten die je anders niet gekregen had.
+Gebruik de identiteit van de persoon voor wie je gaat ontwerpen. Door de identiteit voorop te stellen, krijg je ongetwijfeld nieuwe ideeën en inzichten.
 
 ### Toepassing
 Roger vind (onder andere) muziek van U2 leuk om naar te luisteren. In het onderdeel hieronder zal ik dit verder toelichten, maar ik heb ook muziek van U2 toegevoegd aan de applicatie.
@@ -43,6 +52,8 @@ Roger vind (onder andere) muziek van U2 leuk om naar te luisteren. In het onderd
 
 ### Omschrijving
 Naast dat het vaak ook wel leuk is, zorgt het er ook voor dat je buiten de kaders gaat denken. Door iets te doen wat op voorhand nogal 'onzinnig' lijkt, maak je dingen die uiteindelijk misschien toch niet zo onzinnig zijn.
+
+Door onzin toe te voegen, maak je alle dingen die je kunt bedenken zonder dat je ze gek vindt. Door dit te doen, ontstaan er een hoop dingen die eigenlijk helemaal niet zo gek blijken te zijn.
 
 ### Toepassing
 Ik heb wat onzinnigheden toegevoegd aan wat toetsen. Op het moment dat je op de `p`-toets drukt, speelt U2 af en wanneer je op de `m`-toets drukt, wordt er een mop verteld. Het is wel handig dat Roger dit weet en daarom wordt dit toegelicht bij de handleiding.
