@@ -23,5 +23,3 @@ Je wilt eigenlijk dat mensen bij het openen van de website al hun voorkeur geven
 In de praktijk maken deze subdomeinen allemaal gebruik van dezelfde API/database, maar het visuele gedeelte verschilt per geval. Voor Roger zou je dan: geluid.example.com kunnen doen.
 
 Ik wil mij voor dit vak met name focussen op Roger (slechtziende) en de website/het platform wordt gevuld met statische data.
-
-## Ontwerp
