@@ -33,10 +33,6 @@ Eigenlijk is dit niet iets voor tijdens een test, maar meer vooraf. Je kan er zo
 
 
 # Conclusie vak
-Zorg dat je voor de beoordeling in je Readme (of wiki) een conclusie schrijft waar je in gaat op de leerdoelen en criteria en hoe je dit hebt gehaald. Dit is je bewijsvoering voor het vak.
-
-Schrijf ook op wat je van het vak vond enzo
-
 ## Criteria
 ### Maak verschillende ontwerpen, versies en varianten van je opdracht. Experimenteer met verschillende vormen van interactie en vormgeving. Wat werkt goed? Wat werkt niet goed?
 
@@ -60,3 +56,6 @@ Zie [Exclusive Design](https://github.com/jochemvogel/access-for-all/wiki/Exclus
 Aanschouw
 
 ## Overall
+Ik vond het vak ontzettend interessant. Zelf ben ik een developer en ben ik eerlijk gezegd niet helemaal van het ontwerpen. Dat neemt niet weg dat ontwerpen voor 'beperkte' mensen onbelangrijk is. Het is eigenlijk weer zo iets waar je nooit echt de tijd voor neemt, maar achteraf toch blij mee bent dat je het gedaan hebt.
+
+Het was echt enorm pijnlijk om te zien hoe Roger met de computer om ging. Dingen werkte niet. Hij kon iets niet vinden. enz. enz. Wat mij met name is bij gebleven, is dat een simpel cijfertje voor contrast of het 'halen' van de WCAG checklist niet voldoende is. Het gaat er niet om dat je website AAA is. Natuurlijk is dat belangrijk en mooi, maar daar gaat het niet om. Het gaat erom hoe mensen jou website ervaren. En zoals ik gezien heb, ervaart Roger de meeste websites als een ramp.
