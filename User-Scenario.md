@@ -29,7 +29,7 @@ Momenteel gebruikt hij de iPhone om dingen te bekijken (passief) en zijn PC om t
 Het gebruik van spraak spreekt hem erg aan. Hij geeft de voorkeur aan een echte stem in plaats van een computerstem. Er zit namelijk weinig emotie in.  Wél is het van belang dat hij goede feedback krijgt als hij spraak gebruikt. Op het moment dat hij iets inspreekt en er gebeurt niets, dan weet hij natuurlijk niet wat hij fout gedaan heeft.
 
 ## Waarom?
-
+Roger wilt geen speciale behandeling. Hij wilt begrijpen hoe het hoort te zijn: op de manier hoe het bedacht is. Tegenwoordig loopt hij vaak tegen dingen aan: de screenreader werkt niet goed, er is geen overzicht van een artikel of hij kan geen grafiek lezen. Hij is zich er zeker van bewust dat het voor hem iets meer moeite kost dan normaal, maar dat vindt hij prima. Wat hij niet prima vindt, is dat het hem soms helemaal niet lukt. Het web is voor iedereen, toch?
 
 ## Sources
 
