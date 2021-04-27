@@ -26,11 +26,11 @@ Ook had ik een artikel aan mijn test toegevoegd om te kijken hoe hij dat zou erv
  
 # Wat heb ik geleerd en waar heeft het in geresulteerd?
 
-_Toevoegen hoe het testresultaat is toegepast om het ontwerp te verbeteren_
-
 Het toevoegen van een overzicht aan een artikel was wel iets waar ik nooit eerder aan gedacht had. Het is super logisch, want ik doe het ook altijd. Als je slechtziend/blind ben, kun je dit natuurlijk helemaal niet en gaat die screenreader maar ratelen.
 
 Ook weet ik nu dat ALS ik tekst gebruik dit sans-serif 'moet' zijn. Uit de test bleek dat Roger dit het beste kon lezen. Hoofdletters (uppercase) zorgde er niet voor dat hij het beter kon lezen. Bold wel een beetje, maar niet extreem veel.
+
+Door deze test weet ik dat ik een handleiding ga toevoegen aan mijn concept. Daarnaast voeg ik ook een omschrijving toe aan elk artikel, zodat Roger een overzicht heeft van wat hij in een artikel kan vinden.
 
 Ten slotte heb ik een nog beter beeld gekregen van Roger, waardoor ik ook aan de slag kon gaan met mijn concept. Roger wilt graag nog veel dingen doen en vindt het leuk om nieuwe dingen te leren. Hij is de laatste tijd veel meer bezig met toegankelijkheid (voor de website van de macula vereniging en running blind). Ook gaf hij aan dat hij graag in gesprek wilt met Marie. Zij gaf een gastcollege over Doven. Hieruit kon ik wel halen dat hij graag meer wilt weten over toegankelijkheid en dat dat ook wel een interesse van hem is.
  
