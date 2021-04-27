@@ -52,10 +52,12 @@ De tests zijn overigens hier te vinden: https://hcd.jchm.dev/tests/
 ### Leg de exclusive design principles uit en beschrijf hoe je die hebt toegepast.
 Zie [Exclusive Design](https://github.com/jochemvogel/access-for-all/wiki/Exclusive-Design)
 
-###Zorg dat je voor de beoordeling in je Readme (of wiki) een conclusie schrijft waar je in gaat op de leerdoelen en criteria en hoe je dit hebt gehaald. Dit is je bewijsvoering voor het vak.
+### Zorg dat je voor de beoordeling in je Readme (of wiki) een conclusie schrijft waar je in gaat op de leerdoelen en criteria en hoe je dit hebt gehaald. Dit is je bewijsvoering voor het vak.
 Aanschouw
 
 ## Overall
 Ik vond het vak ontzettend interessant. Zelf ben ik een developer en ben ik eerlijk gezegd niet helemaal van het ontwerpen. Dat neemt niet weg dat ontwerpen voor 'beperkte' mensen onbelangrijk is. Het is eigenlijk weer zo iets waar je nooit echt de tijd voor neemt, maar achteraf toch blij mee bent dat je het gedaan hebt.
 
 Het was echt enorm pijnlijk om te zien hoe Roger met de computer om ging. Dingen werkte niet. Hij kon iets niet vinden. enz. enz. Wat mij met name is bij gebleven, is dat een simpel cijfertje voor contrast of het 'halen' van de WCAG checklist niet voldoende is. Het gaat er niet om dat je website AAA is. Natuurlijk is dat belangrijk en mooi, maar daar gaat het niet om. Het gaat erom hoe mensen jou website ervaren. En zoals ik gezien heb, ervaart Roger de meeste websites als een ramp.
+
+Dit vak (i.c.m. Browser Tech) heeft er best wel voor gezorgd dat ik met 'dit soort dingen' rekening ga houden. Ik deed altijd wel labels bij m'n inputs en keek even of het op elk apparaat het er een beetje oké uit zag, maar nooit echt meer dan dat. Ik ga mezelf niet direct een accessibility expert noemen, maar ik vind dat het als front-end developer noodzakelijk is dat je deze kennis hebt. Ook ben ik me ervan bewust dat ik echt een hoop nog niet weet, dus ik wil graag op de korte termijn mezelf verdiepen in accessibility. Maar wat ik dus geleerd heb: leuk dat accessibility en WCAG, maar testen. Testen. Testen.
