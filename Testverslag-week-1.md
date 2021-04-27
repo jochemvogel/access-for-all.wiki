@@ -31,14 +31,13 @@ Hij is nu genoodzaakt om de muis te gebruiken, maar dit doet hij liever niet. Pr
 
 # Wat heb ik geleerd en waar heeft het in geresulteerd?
 
-
-### _Toevoegen hoe het testresultaat is toegepast om het ontwerp te verbeteren_
-
 Een van de dingen die ik geleerd heb, is het testen van jouw aannames. Het is een inkoppertje, maar je leert er toch altijd weer van als je gaat testen. Ik heb een heel menu in elkaar gezet, maar uiteindelijk werkte het niet goed. Kun je beter een aantal kleine dingen doen. Als er dan iets ‘werkt’, kun je het verder uitbreiden en testen.
 
 Daarnaast heb ik over het algemeen al het een en ander over Roger geleerd. Ik heb gezien dat hij graag wilt leren en wilt blijven doen wat hij altijd al gedaan heeft. Hij is er zich van bewust dat hij bij bepaalde punten tegen dingen aan loopt, maar dit weerhoudt hem er niet van om te kijken hoe hij dingen beter kan maken (voor zichzelf).
 
 Ook heb ik gezien (en gehoord) dat Roger voornamelijk zijn toetsenbord wilt gebruiken. Van nature gebruikt hij nog zijn muis en dat blijft hij wellicht ook wel doen. Tóch heeft hij aangegeven dat het kijken hem regelmatig veel energie kost en daarom gebruikt hij liever zijn toetsenbord. De applicatie die ik ga maken, moet dus goed te gebruiken zijn met het toetsenbord. Een beetje interactie met de muis kan ondersteunend werken, maar moet niet de basis zijn.
+
+In het ontwerp ga ik mij voortaan meer focussen op het toetsenbord gebruik. Er zijn ontzettend veel toetsen, waardoor er een hoop mogelijkheden zijn met het toetsenbord. Wél is het zaak dat dit uitgelegd wordt (door middel van bijvoorbeeld een handleiding).
  
 # Wat ga ik volgende week doen?
 Ik wil een variant op het menu maken. Nu zei ik voor wat Roger moest doen, maar eigenlijk wil je dat hij er zelf uit komt. Wellicht dat ik een handleiding ga gebruiken en de SpeechSynthesis API om dingen voor te lezen. Ik ben benieuwd of dat problemen met de screenreader gaat opleveren.
