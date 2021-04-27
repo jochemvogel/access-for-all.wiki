@@ -1,6 +1,4 @@
 # Test conclusie
-Wat zijn de do's en don'ts over hoe je goed kunt testen.
-
 ## Do's 
 ### Geef context en concrete opdracht
 Zelf heb ik ook weer even **Don't make me think** gelezen om te kijken of daar nog zinnige dingen uit kwamen. Er stond wel iets wat ik mee nam in de testen. Je moet context geven aan de testpersoon en een duidelijke opdracht, dus: Stel je komt op de website en je wilt graag een artikel lezen. Voordat je het artikel leest, wil je eerst weten hoe lang het is. Kun je mij vertellen hoe lang het eerste artikel is. Zo geef je een concrete opdracht en laat je de gebruiker toch z'n eigen ding doen.
