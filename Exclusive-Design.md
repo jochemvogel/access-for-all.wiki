@@ -48,6 +48,12 @@ Gebruik de identiteit van de persoon voor wie je gaat ontwerpen. Door de identit
 ### Toepassing
 Roger vind (onder andere) muziek van U2 leuk om naar te luisteren. In het onderdeel hieronder zal ik dit verder toelichten, maar ik heb ook muziek van U2 toegevoegd aan de applicatie.
 
+Daarnaast merkte ik dat Roger graag wilt doen wat iedereen doet. Hij heeft nu vaak het gevoel dat hij iets fout doet en dat wilt hij niet. Om deze reden heb ik het heel simplistisch gehouden. Je kunt er doorheen tabben. Je kunt informatie krijgen over alles. Niet meer, niet minder.
+
+Ook is de website heel erg gericht op informatie: blogs, kennisbank, events etc. Ik heb gemerkt dat Roger een leergierig persoon is en daarom heb ik geprobeerd om het concept daar omheen te bouwen.
+
+De dark mode is natuurlijk ook wel typerend. Niet dat Roger een donker persoon is (haha), maar omdat dat iets is wat zijn voorkeur heeft. Hij vindt het prettig.
+
 ## 4). Add Nonsense 😵‍💫
 
 ### Omschrijving
