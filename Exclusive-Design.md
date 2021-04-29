@@ -1,6 +1,6 @@
 # Background information
 
-Exclusive Design is een idee van [Vasilis](https://exclusive-design.vasilis.nl/). Deze principes zijn gebaseerd op (en eigenlijk tegenhanger van) de [https://inclusivedesignprinciples.org/nl/](Inclusive Design Principles). Maar om inclusieve websites te kunnen maken, is het nodig om ook te weten te komen wie de exclusieve personen zijn. 
+Exclusive Design is een idee van [Vasilis](https://exclusive-design.vasilis.nl/). Deze principes zijn gebaseerd op (en eigenlijk tegenhanger van) de [Inclusive Design Principles](https://inclusivedesignprinciples.org/nl/). Maar om inclusieve websites te kunnen maken, is het nodig om ook te weten te komen wie de exclusieve personen zijn. 
 
 Om te testen of het goede principes zijn, kun je ze het beste omdraaien en te kijken wat er dan gebeurt. Dat heeft Vasilis gedaan. Hij heeft de Inclusive Design Principles omgedraaid en kreeg de volgende vier Exclusive Design Principles:
 
