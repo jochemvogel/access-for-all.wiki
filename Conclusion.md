@@ -45,7 +45,7 @@ Zie [User Scenario](https://github.com/jochemvogel/access-for-all/wiki/User-Scen
 
 ### Test je ideeen en ontwerp 3 keer met de test-persoon. Verbeter je ontwerp op basis van de feedback die je hebt gekregen uit de tests. Documenteer de testen goed.
 
-Zie testverslagen van [week1](https://github.com/jochemvogel/access-for-all/wiki/Testverslag-week-1), [week 2](https://github.com/jochemvogel/access-for-all/wiki/Testverslag-week-2) en [week 3](https://github.com/jochemvogel/access-for-all/wiki/Testverslag-week-3).
+Zie testverslagen van [week 1](https://github.com/jochemvogel/access-for-all/wiki/Testverslag-week-1), [week 2](https://github.com/jochemvogel/access-for-all/wiki/Testverslag-week-2) en [week 3](https://github.com/jochemvogel/access-for-all/wiki/Testverslag-week-3).
 
 De tests zijn overigens hier te vinden: https://hcd.jchm.dev/tests/
 
