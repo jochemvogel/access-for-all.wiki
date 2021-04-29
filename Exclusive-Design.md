@@ -18,7 +18,7 @@ Om te kunnen ontwerpen voor iedereen is het nodig dat je elk individueel bestude
 ### Toepassing
 Met behulp van een drietal testen weet ik (als het goed is) het een en ander over Roger. Hij ziet met zijn linkeroog, bijvoorbeeld, het meest. Om deze reden heb ik ervoor gekozen om een menu aan de linkerkant te doen. Ook gaf hij aan dat hij veel wit niet fijn vindt. Dit kost hem te veel energie. Daarom heb ik de website in een dark modus gemaakt.
 
-Door de tests (en eigenlijk ook de gesprekken) kwam ik er bijvoorbeeld ook achter dat Roger automatisch zijn muis gebruikt, maar dit eigenlijk niet meer wilt doen. Hoe meer hij moet kijken, hoe meer energie het hem kost. Het is daarom goed om een app te hebben die goed werkt met het toetsenbord, maar waar hij eventueel ook op kan terugvallen als hij de muis wilt gebruiken.
+Door de tests (en eigenlijk ook de gesprekken) kwam ik er bijvoorbeeld ook achter dat Roger automatisch zijn muis gebruikt, maar dit eigenlijk niet meer wilt doen. Hoe meer hij moet kijken, hoe meer energie het hem kost. Het is daarom goed om een app te hebben die goed werkt met het toetsenbord, maar waar hij eventueel ook op kan terugvallen als hij de muis wilt gebruiken. Het lijkt erop alsof het gebruik van de muis voor hem veilig is, dus daarom moet je hem deze mogelijkheid wel geven.
 
 ## 2). Ignore Conventions 🙅‍♂️
 
