@@ -1,1 +1,1 @@
-_Minor Web - Meesterproef_ | Jungle Gym | by **[Thijs Spijker](https://github.com/iSirThijs)**, **[Roy Kuijper](https://github.com/RooyyDoe)**, **[Sjoerd Reen](https://github.com/sreen020)** & **[Jochem Vogel](https://github.com/jochemvogel)**
+_Minor Web - Human Centered Design_ |  **[Jochem Vogel](https://github.com/jochemvogel)**
